@@ -27,13 +27,9 @@ A clean and practical Todo application built with React and Vite. It helps you o
 ### Prerequisites
 - Node.js (LTS recommended)
 
-### Install
+### Quick Start
 ```bash
 npm install
-```
-
-### Run in Development
-```bash
 npm run dev
 ```
 
