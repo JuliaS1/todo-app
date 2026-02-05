@@ -32,13 +32,3 @@ A clean and practical Todo application built with React and Vite. It helps you o
 npm install
 npm run dev
 ```
-
-### Build for Production
-```bash
-npm run build
-```
-
-### Preview the Production Build
-```bash
-npm run preview
-```
