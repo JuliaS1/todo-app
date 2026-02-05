@@ -12,6 +12,12 @@ A clean and practical Todo application built with React and Vite. It helps you o
 - Dark mode toggle
 - Data persisted in `localStorage`
 
+## Screenshots
+![Done view](docs/screenshots/01-done.png)
+![Welcome view](docs/screenshots/02-welcome.png)
+![Todo view](docs/screenshots/03-todo.png)
+![Stats view](docs/screenshots/04-stats.png)
+
 ## Tech Stack
 - React
 - Vite
@@ -40,9 +46,3 @@ npm run build
 ```bash
 npm run preview
 ```
-
-## Project Path (Local)
-`C:\Users\jsapk\todo-app`
-
-## License
-Not specified.
